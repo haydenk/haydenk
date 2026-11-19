@@ -44,10 +44,3 @@
 ![Rails](https://img.shields.io/badge/Rails-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-
----
-
-<a href="https://5digitalenergy.referralrock.com/l/HAYDENKING74/" target="_blank" title="Same Texas grid, friendlier bill.">
-  <img alt="5 Digital Energy referral banner" src="assets/5de-banner.png" title="Same Texas grid, friendlier bill." />
-</a>
