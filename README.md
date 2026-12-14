@@ -14,8 +14,7 @@ I keep my GitHub Codespaces setup in [workbench](https://github.com/haydenk/work
 ### More about me
 
 - 🧙 [nevermind, figured it out](https://xkcd.com/979/ "If you're reading this, the answer was never posted.")
-- 📺 Working through ["Live Free"](https://www.youtube.com/playlist?list=PLk-gIybirb94bgwkcweCIuQ3HwSAUFCBR "When the Word and not the world become the majority of your week, your life will start to change.")
-- 📚 Currently reading ["The Bible Recap"](https://www.thebiblerecap.com/ "Read, Understand & Love the Bible in 365 Days")
+- 📺 Growing in my faith through [Live Free](https://www.youtube.com/playlist?list=PLk-gIybirb94bgwkcweCIuQ3HwSAUFCBR "When the Word and not the world become the majority of your week, your life will start to change.")
 - 💬 Ask me about AI, Go, or self-hosting
 - 📄 [Resume/CV]([https://github.com/haydenk/vitae/releases/latest/download/hayden_king.pdf](https://src.haydenk.com/haydenk/vitae/releases/download/v2026.04.2/hayden_king.pdf) "Curriculum vitae, freshly compiled.")
 - 📬 [Ask a question](https://github.com/haydenk/haydenk/discussions/new?category=q-a "For the things Google can't quite answer.") · [Collaborate](https://github.com/haydenk/haydenk/discussions/new?category=collaboration "Two heads, one repo.") · [Opportunity](https://github.com/haydenk/haydenk/discussions/new?category=job-opportunity "Hiring? Let's talk.") · [Contact](https://github.com/haydenk/haydenk/discussions/new?category=contact "Public-facing inbox.") · [Private Contact](https://www.haydenk.com/contact/ "Off-the-record channel.")
