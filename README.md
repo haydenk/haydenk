@@ -1,20 +1,23 @@
 # Hey, I'm Hayden — full-stack dev focused on Go, self-hosted tooling, and cloud infrastructure.
 
-🛠️ [workbench](https://src.haydenk.com/haydenk/workbench "Pack once, deploy anywhere — the launchpad for everything below.") — my GitHub Codespaces devcontainer: a ready-to-go environment with cloud CLIs, Docker, dotfiles, and dev tools — the starting point for projects like the ones below
+### What I'm working on
 
-- 🔭 Building [homestead](https://src.haydenk.com/haydenk/homestead "Because the cloud is just someone else's homestead.") — a self-hosted dashboard for home lab services, ongoing passion project
-- 🔭 Building [gridsync](https://src.haydenk.com/haydenk/gridsync "Wrangling Texas electrons into Postgres.") — Rust data hub for ERCOT ESIID data with Postgres and fuzzy search
-- 🌱 Early stages: [statforge](https://src.haydenk.com/haydenk/statforge "Hammered out one stat at a time.") — work in progress
-- 🌱 Early stages: [tablekit](https://src.haydenk.com/haydenk/tablekit "Bring your own plugins — the table's on the house.") — lightweight, zero-dependency TypeScript data table library with a plugin architecture
-- 🌱 Early stages: [particular-set](https://src.haydenk.com/haydenk/particular-set "A very particular set of skills your AI agent will acquire.") — provider-agnostic SKILL.md specs for AI coding agents, also installable as a Claude Code plugin
-- 🔧 Built [overseer](https://src.haydenk.com/haydenk/overseer "Watches your processes so you don't have to.") — zero-dependency Procfile process manager in Go
-- 🌱 Learning to effectively use Claude Code
+- ☕ [Pourover](https://pouroversocial.com/) — My Go app pairs teammates for coffee each week and introduces them by email.
+- 🎙️ [Salt & Hash](https://saltandhash.dev/) — My upcoming podcast about writing software, running a homelab, and following Jesus.
+- 💿 [platter](https://src.haydenk.com/haydenk/platter) — The Python CLI I use to rip, encode, and organize my DVDs and Blu-rays for Jellyfin.
+- 🏠 **Homelab** — I'm writing Ansible playbooks to deploy and manage services in Proxmox containers.
+- 🤖 **Hermes** — I'm teaching my agent to review pull requests and propose dependency updates on Forgejo.
+- ✍️ [The Lab](https://lab.haydenk.com/) — I built [Mimeo](https://github.com/haydenk/mimeo), an 80-column Hugo theme, so my blog reads like a plain-text email.
+
+I keep my GitHub Codespaces setup in [workbench](https://github.com/haydenk/workbench) and my Claude Code and Codex skills in [particular-set](https://github.com/haydenk/particular-set).
+
+### More about me
+
 - 🧙 [nevermind, figured it out](https://xkcd.com/979/ "If you're reading this, the answer was never posted.")
 - 📺 Working through ["Live Free"](https://www.youtube.com/playlist?list=PLk-gIybirb94bgwkcweCIuQ3HwSAUFCBR "When the Word and not the world become the majority of your week, your life will start to change.")
 - 📚 Currently reading ["The Bible Recap"](https://www.thebiblerecap.com/ "Read, Understand & Love the Bible in 365 Days")
 - 💬 Ask me about AI, Go, or self-hosting
 - 📄 [Resume/CV]([https://github.com/haydenk/vitae/releases/latest/download/hayden_king.pdf](https://src.haydenk.com/haydenk/vitae/releases/download/v2026.04.2/hayden_king.pdf) "Curriculum vitae, freshly compiled.")
-- 🌐 [The Lab](https://lab.haydenk.com "The longer-form thinking lives here.")
 - 📬 [Ask a question](https://github.com/haydenk/haydenk/discussions/new?category=q-a "For the things Google can't quite answer.") · [Collaborate](https://github.com/haydenk/haydenk/discussions/new?category=collaboration "Two heads, one repo.") · [Opportunity](https://github.com/haydenk/haydenk/discussions/new?category=job-opportunity "Hiring? Let's talk.") · [Contact](https://github.com/haydenk/haydenk/discussions/new?category=contact "Public-facing inbox.") · [Private Contact](https://www.haydenk.com/contact/ "Off-the-record channel.")
 
 ---
